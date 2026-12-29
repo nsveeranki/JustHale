@@ -1,0 +1,14 @@
+disabled_rules:
+  - trailing_comma
+  - identifier_name
+
+opt_in_rules:
+  - empty_count
+
+line_length:
+  warning: 120
+  error: 160
+
+excluded:
+  - .build
+  - JustHale.xcodeproj
